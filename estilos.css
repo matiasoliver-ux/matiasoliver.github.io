@@ -1,0 +1,32 @@
+:root { --fondo: #f7f3ee; --tinta: #1f1a17; --suave: #6f655d; --telon: #8b1e2d; --linea: #e3dbd1; }
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body { margin: 0; background: var(--fondo); color: var(--tinta); font-family: Georgia, "Times New Roman", serif; line-height: 1.65; }
+a { color: var(--telon); }
+.cabecera { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding: 18px 6vw; border-bottom: 1px solid var(--linea); }
+.marca { text-decoration: none; color: var(--tinta); font-size: 1.25rem; font-weight: bold; }
+.marca span { display: block; font-weight: normal; font-size: .8rem; color: var(--suave); letter-spacing: .04em; }
+nav a { margin-left: 22px; text-decoration: none; color: var(--tinta); font-family: system-ui, sans-serif; font-size: .9rem; }
+nav a:hover { color: var(--telon); }
+main { max-width: 1080px; margin: 0 auto; padding: 0 6vw 64px; }
+.intro { max-width: 720px; padding: 64px 0 32px; }
+.intro h1 { font-size: 3rem; margin: 0; line-height: 1.1; }
+.rol { color: var(--telon); font-style: italic; margin-top: 4px; font-size: 1.1rem; }
+.boton { display: inline-block; padding: 10px 18px; border: 1px solid var(--telon); border-radius: 2px; text-decoration: none; font-family: system-ui, sans-serif; font-size: .9rem; }
+.boton:hover { background: var(--telon); color: #fff; }
+h2 { font-size: 1.5rem; margin-top: 2.2em; }
+.grilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 22px; }
+.tarjeta { display: block; text-decoration: none; color: var(--tinta); background: #fff; border: 1px solid var(--linea); }
+.tarjeta img { width: 100%; aspect-ratio: 3/2; object-fit: cover; display: block; }
+.tarjeta .t { display: block; padding: 12px 14px 4px; font-size: 1.15rem; }
+.tarjeta .premio { display: block; padding: 0 14px 12px; color: var(--telon); font-size: .8rem; font-family: system-ui, sans-serif; }
+.tarjeta:hover .t { color: var(--telon); }
+.texto { max-width: 720px; padding-top: 40px; }
+.texto h1 { font-size: 2.4rem; margin: 0; line-height: 1.15; }
+.portada { width: 100%; margin: 24px 0; border: 1px solid var(--linea); }
+blockquote { margin: 24px 0; padding-left: 18px; border-left: 3px solid var(--telon); font-style: italic; }
+blockquote cite { display: block; font-size: .9rem; color: var(--suave); margin-top: 6px; }
+.migas { font-family: system-ui, sans-serif; font-size: .85rem; margin: 0 0 8px; }
+.nota { margin-top: 32px; color: var(--suave); }
+.pie { text-align: center; color: var(--suave); font-size: .85rem; padding: 32px 6vw; border-top: 1px solid var(--linea); font-family: system-ui, sans-serif; }
+@media (max-width: 600px) { .intro h1 { font-size: 2.2rem; } nav a { margin: 0 16px 0 0; } }
